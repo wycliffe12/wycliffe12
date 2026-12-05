@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wycliffe Karanja — aspiring software developer building web applications and learning full-stack development.">
+  <title>Wycliffe Karanja | Developer Portfolio</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2e;--text:#edf2ff;--muted:#aab6d3;--accent:#72e0c1;--line:#26334e}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1080px,92%);margin:auto}
+    header{position:sticky;top:0;background:#0b1020eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px);z-index:2}
+    nav{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:16px 0}nav strong{letter-spacing:.4px}nav div{display:flex;gap:20px;flex-wrap:wrap;font-size:.92rem}
+    .hero{padding:100px 0 80px;display:grid;grid-template-columns:1.5fr .8fr;gap:40px;align-items:center}
+    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.05;margin:14px 0 20px;letter-spacing:-2px}
+    h2{font-size:2rem;margin:0 0 24px}h3{margin:0 0 10px}.lead{font-size:1.15rem;color:var(--muted);max-width:650px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:11px 18px;border-radius:9px;border:1px solid var(--accent);font-weight:700}.primary{background:var(--accent);color:#07131a}
+    .profile{background:linear-gradient(145deg,#1a2945,#11182b);border:1px solid var(--line);border-radius:22px;padding:28px;text-align:center}
+    .avatar{width:112px;height:112px;border-radius:50%;background:#243858;display:grid;place-items:center;margin:0 auto 16px;font-size:2.6rem;font-weight:800;color:var(--accent)}
+    .profile p{color:var(--muted);margin:6px 0}.section{padding:65px 0;border-top:1px solid var(--line)}.muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:23px}.card p{color:var(--muted);margin:8px 0 14px}
+    .tags{display:flex;gap:9px;flex-wrap:wrap}.tag{background:#1d2a43;color:#cbd8f2;padding:5px 10px;border-radius:20px;font-size:.85rem}
+    .links{display:flex;gap:16px;flex-wrap:wrap;font-size:.93rem}footer{padding:30px 0;color:var(--muted);border-top:1px solid var(--line)}
+    @media(max-width:720px){.hero{grid-template-columns:1fr;padding:65px 0}.grid{grid-template-columns:1fr}nav{align-items:flex-start;flex-direction:column}nav div{gap:13px}h1{letter-spacing:-1px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav><strong>Wycliffe Karanja</strong><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></div></header>
+<main>
+  <section class="wrap hero">
+    <div><div class="eyebrow">Aspiring Software Developer</div><h1>Building, learning<br>and improving.</h1>
+      <p class="lead">Hi, I'm Wycliffe Karanja. I'm a learner and aspiring software developer building practical web applications through IYF WeCan Academy — Season 12. I'm interested in frontend and backend development, APIs, AI and data science.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore my work</a><a class="btn" href="https://github.com/wycliffe12" target="_blank" rel="noreferrer">GitHub profile ↗</a></div>
+    </div>
+    <aside class="profile"><div class="avatar">WK</div><h3>Wycliffe Karanja</h3><p>Web Development Learner</p><p>Kenya</p><div class="tags" style="justify-content:center;margin-top:18px"><span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">Node.js</span></div></aside>
+  </section>
+  <section id="about" class="section"><div class="wrap"><h2>About me</h2><p class="muted" style="max-width:800px">I enjoy learning how applications work from the user interface to backend services, APIs and databases. I practise by building projects, writing tests, collaborating through pull requests and continuously improving my code.</p></div></section>
+  <section id="skills" class="section"><div class="wrap"><h2>Skills & technologies</h2><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">Vite</span><span class="tag">React Router</span><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">REST APIs</span><span class="tag">MongoDB</span><span class="tag">Mongoose</span><span class="tag">SQLite</span><span class="tag">Vitest</span><span class="tag">Jest</span><span class="tag">Git & GitHub</span><span class="tag">GitHub Actions</span></div></div></section>
+  <section id="projects" class="section"><div class="wrap"><h2>Featured projects</h2><div class="grid">
+    <article class="card"><h3>Weather Dashboard</h3><p>A JavaScript weather app using the OpenWeatherMap API, asynchronous JavaScript and dynamic data rendering.</p><div class="links"><a href="https://github.com/wycliffe12/iyf-s12-week-06-wycliffe12" target="_blank" rel="noreferrer">Source code ↗</a></div></article>
+    <article class="card"><h3>To-Do App</h3><p>A modular JavaScript task manager with automated Vitest tests, ESLint and Prettier.</p><div class="links"><a href="https://github.com/wycliffe12/iyf-s12-week-07-wycliffe12" target="_blank" rel="noreferrer">Repository ↗</a><a href="https://wycliffe12.github.io/iyf-s12-week-07-wycliffe12/" target="_blank" rel="noreferrer">Live app ↗</a></div></article>
+    <article class="card"><h3>CommunityHub</h3><p>A React practice project for reusable components, posts, application state and page navigation.</p><div class="links"><a href="https://github.com/wycliffe12/communityhub-wycliffe12" target="_blank" rel="noreferrer">Source code ↗</a></div></article>
+    <article class="card"><h3>CommunityHub Team Project</h3><p>A collaborative community platform. Practised frontend development, team Git workflows, backend setup and API integration.</p><div class="links"><a href="https://github.com/SketchAlien/iyf-s12-communityhub-team-SketchAlien" target="_blank" rel="noreferrer">Team repository ↗</a><a href="https://silly-starburst-2518df.netlify.app/#home" target="_blank" rel="noreferrer">Live project ↗</a></div></article>
+    <article class="card"><h3>Listings API</h3><p>Contributed a listings API using Node.js, Express, MongoDB and Mongoose, including CRUD operations, error handling and tests.</p><div class="links"><a href="https://github.com/SketchAlien/iyf-s12-communityhub-team-SketchAlien" target="_blank" rel="noreferrer">Team repository ↗</a></div></article>
+  </div></div></section>
+  <section id="contact" class="section"><div class="wrap"><h2>Let's connect</h2><p class="muted">I'm open to learning, collaboration, beginner-friendly projects and constructive feedback.</p><div class="links"><a href="mailto:wycliffekaranjakariuki7991@gmail.com">Email me ↗</a><a href="https://github.com/wycliffe12" target="_blank" rel="noreferrer">GitHub ↗</a></div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Wycliffe Karanja · Built with HTML and CSS · Always learning, building and improving.</div></footer>
+</body></html>
